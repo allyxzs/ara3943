@@ -1,0 +1,10 @@
+name: ara3943
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Tax Diary — financial diary of taxes & filing with timeline, milestones and monthly retrospective (ARA 3943, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3943:
+    main: src/main.cr
