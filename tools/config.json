@@ -1,0 +1,33 @@
+{
+ "n": 3943,
+ "name": "Tax Diary",
+ "function": "financial diary of taxes & filing with timeline, milestones and monthly retrospective",
+ "palette": "#e2e8f0",
+ "layout": "orbit",
+ "port": 39430,
+ "defaults": [
+  48.0,
+  3.0,
+  3000.0,
+  2500.0
+ ],
+ "result": [
+  500.0,
+  166.67,
+  16.67,
+  16.0
+ ],
+ "inputs": [
+  "Diary entries",
+  "Months covered",
+  "Total money in",
+  "Total money out"
+ ],
+ "outputs": [
+  "Net over the period",
+  "Average net per month",
+  "Kept share of money in (%)",
+  "Entries per month"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"22\" y=\"22\" width=\"76\" height=\"76\" rx=\"16\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"8\"/><circle cx=\"42\" cy=\"42\" r=\"8\" fill=\"#e2e8f0\"/><circle cx=\"78\" cy=\"42\" r=\"8\" fill=\"#e2e8f0\"/><circle cx=\"60\" cy=\"60\" r=\"8\" fill=\"#e2e8f0\"/><circle cx=\"42\" cy=\"78\" r=\"8\" fill=\"#e2e8f0\"/><circle cx=\"78\" cy=\"78\" r=\"8\" fill=\"#e2e8f0\"/></svg>"
+}
